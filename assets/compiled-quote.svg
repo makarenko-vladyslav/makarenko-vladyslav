@@ -69,8 +69,8 @@
     
         </style>
         <div class="container">
-          <h3>I don't comment on the code itself because I feel that properly written code is very much self-documented.</h3>
-          <p>- Gary Kildall</p>
+          <h3>The complexity of software is an essential property, not an accidental one. Hence descriptions of a software entity that abstract away its complexity often abstract away its essence.</h3>
+          <p>- Fred Brooks</p>
         </div>
       </div>
     </foreignObject>
