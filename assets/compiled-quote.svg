@@ -69,8 +69,8 @@
     
         </style>
         <div class="container">
-          <h3>Most programming languages contain good parts and bad parts. I discovered that I could be better programmer by using only the good parts and avoiding the bad parts.</h3>
-          <p>- Douglas Crockford</p>
+          <h3>Size almost always involves complexity, and complexity confuses programmers. Confused programmers, in turn, introduce mistakes (bugs) into programs.</h3>
+          <p>- Marijn Haverbeke</p>
         </div>
       </div>
     </foreignObject>
