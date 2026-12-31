@@ -69,8 +69,8 @@
     
         </style>
         <div class="container">
-          <h3>The manager's function is not to make people work, but to make it possible for people to work.</h3>
-          <p>- Tom DeMarco</p>
+          <h3>Premature abstraction is as bad as premature optimization.</h3>
+          <p>- Luciano Ramalho</p>
         </div>
       </div>
     </foreignObject>
